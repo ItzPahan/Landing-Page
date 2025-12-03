@@ -1,0 +1,157 @@
+*{
+    font-family: Roboto;
+    margin: 0;
+}
+
+.Header {
+    background-color: #1F2937;
+    margin: 0px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    gap: 100px;
+}
+
+Hlogo {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+a {
+    color: #E5E7EB;
+    text-decoration: none;
+
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 18px;
+    color: #E5E7EB;
+    display: flex;
+    gap: 20px;
+}
+
+.Hero {
+    background-color: #1F2937;
+    color:#F9FAF8;
+    display: flex;
+    padding: 50px;
+    justify-content: space-around;
+}
+
+#image {
+    border: 10px white solid;
+}
+
+#text {
+    width: 500px;
+    
+}
+
+topic {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+p {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+#Signup1 {
+    background-color: #3882F6;
+    color: white;
+    border: none;
+    font-size: 18px;
+    padding: 5px 30px;
+    border-radius: 8px;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 25px;
+    padding-top: 10px;
+}
+
+#maintext {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    justify-content: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+#card p {
+    color: #1F2937;
+    width: 200px;
+    text-align: center;
+}
+
+#card img {
+    border: 5px solid #3882F6;
+    border-radius: 8px;
+}
+
+#card {
+    padding: 25px;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    padding: 50px 20%;
+    margin: 50px 0;
+}
+
+quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+quoter {
+    color: #1F2937;
+    font-weight: 900;
+    font-size: 18px;
+}
+
+#Signup2 {
+    font-size: 18px;
+    color: #F9FAF8;
+    background-color: #3882F6;
+    border: 3px solid #E5E7EB;
+    padding: 5px 30px;
+    border-radius: 8px;
+}
+.Ribbon {
+    background-color: #3882F6;
+    padding: 50px;
+    margin: 50px 15%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#CTA {
+    color: #F9FAF8;
+    font-size: 25px;
+}
+
+.Footer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    text-align: center;
+    font-size: 20px;
+    padding: 25px;
+}
